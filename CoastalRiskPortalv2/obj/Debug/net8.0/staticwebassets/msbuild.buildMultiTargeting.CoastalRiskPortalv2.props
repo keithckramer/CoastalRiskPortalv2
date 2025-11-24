@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\CoastalRiskPortalv2.props" />
+</Project>
