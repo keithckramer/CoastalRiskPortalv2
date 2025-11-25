@@ -43,12 +43,12 @@
       "RelativeMoniker": "D:0:0:{964C640E-8B18-4C38-8B15-BA17B530E6B7}|CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj|solutionrelative:coastalriskportalv2\\domain\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Migrations\\20251123194837_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CoastalRiskPortalv2\\Migrations\\20251123194837_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{964C640E-8B18-4C38-8B15-BA17B530E6B7}|CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj|c:\\code\\code\\acic\\coastalriskportalv2\\coastalriskportalv2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{964C640E-8B18-4C38-8B15-BA17B530E6B7}|CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj|solutionrelative:coastalriskportalv2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{964C640E-8B18-4C38-8B15-BA17B530E6B7}|CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj|c:\\code\\code\\acic\\coastalriskportalv2\\coastalriskportalv2\\migrations\\20251123194837_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{964C640E-8B18-4C38-8B15-BA17B530E6B7}|CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj|solutionrelative:coastalriskportalv2\\migrations\\20251123194837_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,21 +58,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "CoastalRiskPortalv2\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "CoastalRiskPortalv2\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T21:52:31.946Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -83,47 +70,7 @@
               "RelativeToolTip": "CoastalRiskPortalv2\\Controllers\\RenewalsController.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAAADcAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T21:49:46.139Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UpcomingRenewalDto.cs",
-              "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Dto\\UpcomingRenewalDto.cs",
-              "RelativeDocumentMoniker": "CoastalRiskPortalv2\\Dto\\UpcomingRenewalDto.cs",
-              "ToolTip": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Dto\\UpcomingRenewalDto.cs",
-              "RelativeToolTip": "CoastalRiskPortalv2\\Dto\\UpcomingRenewalDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T21:48:37.402Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "DbSeeder.cs",
-              "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Infrastructure\\DbSeeder.cs",
-              "RelativeDocumentMoniker": "CoastalRiskPortalv2\\Infrastructure\\DbSeeder.cs",
-              "ToolTip": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Infrastructure\\DbSeeder.cs",
-              "RelativeToolTip": "CoastalRiskPortalv2\\Infrastructure\\DbSeeder.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T20:42:35.298Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CoastalRiskPortalv2.csproj",
-              "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj",
-              "RelativeDocumentMoniker": "CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj",
-              "ToolTip": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj",
-              "RelativeToolTip": "CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-23T19:18:33.159Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T21:49:46.139Z"
             },
             {
               "$type": "Document",
@@ -140,7 +87,55 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "CoastalRiskPortalv2\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "CoastalRiskPortalv2\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:52:31.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpcomingRenewalDto.cs",
+              "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Dto\\UpcomingRenewalDto.cs",
+              "RelativeDocumentMoniker": "CoastalRiskPortalv2\\Dto\\UpcomingRenewalDto.cs",
+              "ToolTip": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Dto\\UpcomingRenewalDto.cs",
+              "RelativeToolTip": "CoastalRiskPortalv2\\Dto\\UpcomingRenewalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:48:37.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Infrastructure\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "CoastalRiskPortalv2\\Infrastructure\\DbSeeder.cs",
+              "ToolTip": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Infrastructure\\DbSeeder.cs",
+              "RelativeToolTip": "CoastalRiskPortalv2\\Infrastructure\\DbSeeder.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:42:35.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CoastalRiskPortalv2.csproj",
+              "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj",
+              "RelativeDocumentMoniker": "CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj",
+              "ToolTip": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj",
+              "RelativeToolTip": "CoastalRiskPortalv2\\CoastalRiskPortalv2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-23T19:18:33.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\appsettings.json",
               "RelativeDocumentMoniker": "CoastalRiskPortalv2\\appsettings.json",
@@ -160,8 +155,7 @@
               "RelativeToolTip": "CoastalRiskPortalv2\\Domain\\Policy.cs",
               "ViewState": "AgIAAHgAAAAAAAAAAAAAAIwAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T04:50:27.226Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T04:50:27.226Z"
             },
             {
               "$type": "Document",
@@ -173,8 +167,7 @@
               "RelativeToolTip": "CoastalRiskPortalv2\\Persistence\\CoastalRiskDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T14:50:37.8Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T14:50:37.8Z"
             },
             {
               "$type": "Document",
@@ -186,12 +179,11 @@
               "RelativeToolTip": "CoastalRiskPortalv2\\Domain\\Claim.cs",
               "ViewState": "AgIAAGQAAAAAAAAAAAAIwBwAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T04:54:33.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T04:54:33.537Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "20251123194837_InitialCreate.cs",
               "DocumentMoniker": "C:\\Code\\Code\\ACIC\\CoastalRiskPortalv2\\CoastalRiskPortalv2\\Migrations\\20251123194837_InitialCreate.cs",
               "RelativeDocumentMoniker": "CoastalRiskPortalv2\\Migrations\\20251123194837_InitialCreate.cs",
@@ -199,8 +191,7 @@
               "RelativeToolTip": "CoastalRiskPortalv2\\Migrations\\20251123194837_InitialCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T19:48:37.61Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T19:48:37.61Z"
             },
             {
               "$type": "Document",
@@ -212,8 +203,7 @@
               "RelativeToolTip": "CoastalRiskPortalv2\\Domain\\Building.cs",
               "ViewState": "AgIAAGIAAAAAAAAAAAAcwIAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T01:48:19.821Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T01:48:19.821Z"
             }
           ]
         }

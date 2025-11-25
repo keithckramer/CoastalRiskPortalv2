@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoastalRiskPortalv2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c964825c3edd6b37bf2593bd05fcaa92ba8b7201")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoastalRiskPortalv2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoastalRiskPortalv2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
